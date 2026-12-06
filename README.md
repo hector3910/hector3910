@@ -1,6 +1,6 @@
 # Héctor Sanjuan
 
-**Data science and data engineering**
+## Data science and data engineering
 
 I work mainly in Python and like figuring out which errors a good average score can hide. When I work on a team, I document how we prepare the data and evaluate the models so we can review those decisions together.
 
